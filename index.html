@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'"
+    />
+    <title>HESED Painting of Georgia LLC — Residential &amp; Commercial Painting</title>
+    <meta
+      name="description"
+      content="HESED Painting of Georgia LLC — Precision residential and commercial painting, cabinet refinishing, before &amp; after gallery, and client reviews."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="spectrum-bar" aria-hidden="true"></div>
+
+    <!-- Prototype Mode Notice -->
+    <div class="prototype-ribbon">
+      <div class="container prototype-ribbon__inner">
+        <div>
+          <span class="prototype-ribbon__badge" data-i18n="ribbon.badge">Visual Prototype Mode</span>
+          <span> — </span>
+          <span data-i18n="ribbon.note">
+            Interactive layout preview with sample data &amp; offline-ready visuals.
+          </span>
+        </div>
+        <a href="admin.html" class="btn btn--outline-gold btn--sm" data-i18n="ribbon.adminLink">
+          Open Admin Demo →
+        </a>
+      </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="site-header">
+      <nav class="container navbar" aria-label="Main navigation">
+        <a href="#top" class="brand">
+          <img
+            src="hesed.webp"
+            alt="HESED Painting of Georgia LLC Logo"
+            class="brand__logo"
+            width="52"
+            height="52"
+          />
+          <span class="brand__text">
+            <span class="brand__name">HESED</span>
+            <span class="brand__sub">Painting of Georgia LLC</span>
+          </span>
+        </a>
+
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#services" data-i18n="nav.services">Services</a></li>
+          <li><a href="#gallery" data-i18n="nav.gallery">Before &amp; After</a></li>
+          <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+          <li><a href="#estimate" data-i18n="nav.contact">Free Estimate</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">
+              EN
+            </button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="pt" aria-pressed="false">
+              PT
+            </button>
+          </div>
+          <a href="admin.html" class="btn btn--outline-gold btn--sm" data-i18n="nav.admin">
+            Admin Demo
+          </a>
+          <button
+            type="button"
+            class="nav-toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="primary-nav"
+            aria-label="Toggle navigation menu"
+          >
+            ☰
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero__grid">
+          <div>
+            <div class="eyebrow" data-i18n="hero.eyebrow">
+              Georgia's Trusted Painting Craftsmen
+            </div>
+            <h1 class="hero__title">
+              <span data-i18n="hero.titlePrefix">Precision Finishes That </span>
+              <span class="hero__title-accent" data-i18n="hero.titleAccent">
+                Transform Every Space
+              </span>
+            </h1>
+            <p class="hero__lead" data-i18n="hero.lead">
+              Residential and commercial painting across Georgia. From meticulous surface prep to
+              spotless final walkthroughs, HESED Painting of Georgia LLC delivers durable beauty
+              backed by craftsmanship.
+            </p>
+            <div class="hero__ctas">
+              <a href="#estimate" class="btn btn--gold" data-i18n="hero.ctaEstimate">
+                Request a Free Estimate
+              </a>
+              <a href="#gallery" class="btn btn--ghost-light" data-i18n="hero.ctaGallery">
+                View Before &amp; After
+              </a>
+            </div>
+            <div class="trust-row">
+              <div class="trust-pill">
+                <span class="trust-pill__value" data-i18n="hero.trust1Val">
+                  Licensed &amp; Insured
+                </span>
+                <span class="trust-pill__label" data-i18n="hero.trust1Lbl">
+                  Full Georgia LLC Coverage
+                </span>
+              </div>
+              <div class="trust-pill">
+                <span class="trust-pill__value" data-i18n="hero.trust2Val">4.9 ★ Rated</span>
+                <span class="trust-pill__label" data-i18n="hero.trust2Lbl">
+                  Verified Homeowner Reviews
+                </span>
+              </div>
+              <div class="trust-pill">
+                <span class="trust-pill__value" data-i18n="hero.trust3Val">Before &amp; After</span>
+                <span class="trust-pill__label" data-i18n="hero.trust3Lbl">
+                  Photo &amp; Video Proof
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero__showcase">
+            <img
+              src="hesed.webp"
+              alt="HESED Painting of Georgia LLC Emblem"
+              class="hero__emblem"
+              width="260"
+              height="260"
+            />
+            <p class="hero__card-caption" data-i18n="hero.cardCaption">
+              Inspired by our signature palette: crisp prep, enduring protection, and vibrant color
+              precision.
+            </p>
+            <div class="swatch-strip" aria-hidden="true">
+              <span class="swatch-dot swatch-dot--red"></span>
+              <span class="swatch-dot swatch-dot--orange"></span>
+              <span class="swatch-dot swatch-dot--gold"></span>
+              <span class="swatch-dot swatch-dot--teal"></span>
+              <span class="swatch-dot swatch-dot--navy"></span>
+              <span class="swatch-dot swatch-dot--alabaster"></span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <div>
+            <div class="eyebrow" data-i18n="about.eyebrow">About Our Company</div>
+            <h2 class="section-title" data-i18n="about.title">
+              Craftsmanship Built on Integrity &amp; Clean Execution
+            </h2>
+            <p class="section-subtitle" data-i18n="about.subtitle">
+              At HESED Painting of Georgia LLC, every wall, cabinet, and exterior facade is treated
+              like our own home. We combine premium coatings, disciplined preparation, and
+              transparent communication.
+            </p>
+
+            <div class="about-highlights">
+              <article class="highlight-box">
+                <h3 class="highlight-box__title" data-i18n="about.hl1Title">
+                  Zero-Mess Protection
+                </h3>
+                <p class="highlight-box__text" data-i18n="about.hl1Text">
+                  Floors, furniture, and landscaping carefully masked before the first drop of paint.
+                </p>
+              </article>
+              <article class="highlight-box">
+                <h3 class="highlight-box__title" data-i18n="about.hl2Title">Premium Materials</h3>
+                <p class="highlight-box__text" data-i18n="about.hl2Text">
+                  Top-tier architectural coatings engineered for Georgia's heat and humidity.
+                </p>
+              </article>
+              <article class="highlight-box">
+                <h3 class="highlight-box__title" data-i18n="about.hl3Title">On-Time Schedules</h3>
+                <p class="highlight-box__text" data-i18n="about.hl3Text">
+                  Clear daily updates and reliable completion dates without surprises.
+                </p>
+              </article>
+              <article class="highlight-box">
+                <h3 class="highlight-box__title" data-i18n="about.hl4Title">
+                  Satisfaction Walkthrough
+                </h3>
+                <p class="highlight-box__text" data-i18n="about.hl4Text">
+                  We inspect every trim line and corner together before calling the job done.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <aside class="process-card">
+            <h3 class="process-card__title" data-i18n="about.processTitle">
+              Our 4-Step Painting Standard
+            </h3>
+            <ol class="process-list">
+              <li class="process-step">
+                <span class="process-step__num">01</span>
+                <div>
+                  <h4 data-i18n="about.step1Title">1. Surface Prep &amp; Repair</h4>
+                  <p data-i18n="about.step1Desc">
+                    Patching drywall, sanding rough edges, caulking gaps, and priming stains.
+                  </p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="process-step__num">02</span>
+                <div>
+                  <h4 data-i18n="about.step2Title">2. Full Masking &amp; Shielding</h4>
+                  <p data-i18n="about.step2Desc">
+                    Heavy-duty drop cloths, tape lines, and dust containment across work zones.
+                  </p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="process-step__num">03</span>
+                <div>
+                  <h4 data-i18n="about.step3Title">3. Precision Application</h4>
+                  <p data-i18n="about.step3Desc">
+                    Even spray, brush, and roller coats for uniform sheen and lasting coverage.
+                  </p>
+                </div>
+              </li>
+              <li class="process-step">
+                <span class="process-step__num">04</span>
+                <div>
+                  <h4 data-i18n="about.step4Title">4. Final Inspection &amp; Cleanup</h4>
+                  <p data-i18n="about.step4Desc">
+                    Detailed touch-ups, spotless cleanup, and client sign-off.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="section section--surface" id="services">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow" data-i18n="services.eyebrow">Our Services</div>
+            <h2 class="section-title" data-i18n="services.title">
+              Complete Residential &amp; Commercial Painting
+            </h2>
+            <p class="section-subtitle" data-i18n="services.subtitle">
+              Tailored solutions built for Georgia homes, offices, and retail spaces (sample
+              service scope ready for client customization).
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">🏠</div>
+              <h3 class="service-card__title" data-i18n="services.s1Title">Interior Painting</h3>
+              <p class="service-card__desc" data-i18n="services.s1Desc">
+                Walls, ceilings, crown molding, baseboards, and accent walls with crisp cut lines.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">🏡</div>
+              <h3 class="service-card__title" data-i18n="services.s2Title">Exterior Painting</h3>
+              <p class="service-card__desc" data-i18n="services.s2Desc">
+                Weather-resistant siding, brick, stucco, shutters, and fascia built for Georgia
+                seasons.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">🏢</div>
+              <h3 class="service-card__title" data-i18n="services.s3Title">Commercial Painting</h3>
+              <p class="service-card__desc" data-i18n="services.s3Desc">
+                Offices, retail storefronts, and tenant build-outs completed with minimal downtime.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">✨</div>
+              <h3 class="service-card__title" data-i18n="services.s4Title">Cabinet Refinishing</h3>
+              <p class="service-card__desc" data-i18n="services.s4Desc">
+                Factory-smooth sprayed finishes for kitchen and bathroom cabinetry at a fraction of
+                replacement cost.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">🛠️</div>
+              <h3 class="service-card__title" data-i18n="services.s5Title">
+                Drywall &amp; Trim Repair
+              </h3>
+              <p class="service-card__desc" data-i18n="services.s5Desc">
+                Seamless crack patching, texture matching, wood rot repair, and trim carpentry prep.
+              </p>
+            </article>
+            <article class="service-card">
+              <div class="service-card__icon" aria-hidden="true">💧</div>
+              <h3 class="service-card__title" data-i18n="services.s6Title">Pressure Washing</h3>
+              <p class="service-card__desc" data-i18n="services.s6Desc">
+                Deep exterior cleaning for driveways, decks, siding, and patios prior to coating.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Before & After Gallery Section -->
+      <section class="section section--dark" id="gallery">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow" data-i18n="gallery.eyebrow">Before &amp; After Showcase</div>
+            <h2 class="section-title" data-i18n="gallery.title">
+              Real Transformations in Photos &amp; Video
+            </h2>
+            <p class="section-subtitle" data-i18n="gallery.subtitle">
+              Drag the gold slider to compare Before &amp; After photos, or preview project video
+              reels. New items are managed via the Admin page.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Gallery category filter">
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="all"
+              aria-pressed="true"
+              data-i18n="gallery.filterAll"
+            >
+              All Projects
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="interior"
+              aria-pressed="false"
+              data-i18n="gallery.filterInterior"
+            >
+              Interior
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="exterior"
+              aria-pressed="false"
+              data-i18n="gallery.filterExterior"
+            >
+              Exterior
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="cabinets"
+              aria-pressed="false"
+              data-i18n="gallery.filterCabinets"
+            >
+              Cabinets
+            </button>
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="video"
+              aria-pressed="false"
+              data-i18n="gallery.filterVideos"
+            >
+              Videos
+            </button>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <!-- Project 1: Interior Before/After -->
+            <article class="project-card" data-category="interior">
+              <div class="ba-compare" data-ba-compare>
+                <div class="ba-layer ba-layer--after" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#f4f1ea" />
+                    <rect x="0" y="0" width="640" height="24" fill="#ffffff" />
+                    <rect x="0" y="310" width="640" height="90" fill="#8b6b4a" />
+                    <rect x="0" y="294" width="640" height="16" fill="#ffffff" />
+                    <rect x="420" y="0" width="220" height="294" fill="#1d2430" />
+                    <rect x="470" y="75" width="120" height="90" rx="4" fill="#2a3342" stroke="#d4af37" stroke-width="4" />
+                    <rect x="115" y="210" width="220" height="84" rx="12" fill="#e5dfd3" />
+                    <rect x="130" y="190" width="190" height="32" rx="8" fill="#d9d1c2" />
+                    <rect x="75" y="68" width="160" height="110" fill="#dbeafe" stroke="#ffffff" stroke-width="8" />
+                  </svg>
+                </div>
+                <div class="ba-layer ba-layer--before" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#cfc5b2" />
+                    <rect x="0" y="310" width="640" height="90" fill="#7c6348" />
+                    <rect x="0" y="294" width="640" height="16" fill="#d8d1c4" />
+                    <path d="M180 95 L235 130 L215 160" stroke="#9b8f7a" stroke-width="4" fill="none" />
+                    <rect x="295" y="110" width="54" height="36" fill="#b8b0a0" opacity="0.85" />
+                    <rect x="470" y="150" width="68" height="44" fill="#b8b0a0" opacity="0.8" />
+                    <rect x="115" y="210" width="220" height="84" rx="12" fill="#b5ab99" />
+                    <rect x="75" y="68" width="160" height="110" fill="#a9b4bd" stroke="#d4ccc0" stroke-width="8" />
+                  </svg>
+                </div>
+                <span class="ba-tag ba-tag--before" data-i18n="gallery.tagBefore">Before</span>
+                <span class="ba-tag ba-tag--after" data-i18n="gallery.tagAfter">After</span>
+                <div class="ba-divider">
+                  <div class="ba-handle" aria-hidden="true">⇄</div>
+                </div>
+                <input
+                  type="range"
+                  class="ba-range"
+                  min="5"
+                  max="95"
+                  value="50"
+                  data-i18n-aria="gallery.sliderAria"
+                  aria-label="Drag to compare before and after transformation"
+                />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span data-i18n="gallery.p1Cat">Interior • Marietta, GA</span>
+                </div>
+                <h3 class="project-card__title" data-i18n="gallery.p1Title">
+                  Living Room Full Repaint &amp; Trim Refresh
+                </h3>
+                <p class="project-card__desc" data-i18n="gallery.p1Desc">
+                  Drywall crack repair, matte alabaster walls, and satin white crown molding.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 2: Exterior Before/After -->
+            <article class="project-card" data-category="exterior">
+              <div class="ba-compare" data-ba-compare>
+                <div class="ba-layer ba-layer--after" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#89b4d8" />
+                    <rect x="0" y="305" width="640" height="95" fill="#4f7942" />
+                    <polygon points="100,175 320,65 540,175" fill="#181c23" />
+                    <rect x="135" y="175" width="370" height="150" fill="#2a313d" />
+                    <rect x="135" y="175" width="370" height="12" fill="#ffffff" />
+                    <rect x="292" y="220" width="56" height="105" fill="#d4af37" stroke="#ffffff" stroke-width="5" />
+                    <rect x="175" y="210" width="75" height="65" fill="#dbeafe" stroke="#ffffff" stroke-width="6" />
+                    <rect x="390" y="210" width="75" height="65" fill="#dbeafe" stroke="#ffffff" stroke-width="6" />
+                  </svg>
+                </div>
+                <div class="ba-layer ba-layer--before" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#9fb0bd" />
+                    <rect x="0" y="305" width="640" height="95" fill="#6b7a5e" />
+                    <polygon points="100,175 320,65 540,175" fill="#49453f" />
+                    <rect x="135" y="175" width="370" height="150" fill="#b8ae97" />
+                    <rect x="170" y="235" width="70" height="22" fill="#8d836f" opacity="0.55" />
+                    <rect x="385" y="260" width="90" height="18" fill="#8d836f" opacity="0.5" />
+                    <rect x="292" y="220" width="56" height="105" fill="#755943" stroke="#d5cdbc" stroke-width="5" />
+                    <rect x="175" y="210" width="75" height="65" fill="#7d8c99" stroke="#d5cdbc" stroke-width="6" />
+                    <rect x="390" y="210" width="75" height="65" fill="#7d8c99" stroke="#d5cdbc" stroke-width="6" />
+                  </svg>
+                </div>
+                <span class="ba-tag ba-tag--before" data-i18n="gallery.tagBefore">Before</span>
+                <span class="ba-tag ba-tag--after" data-i18n="gallery.tagAfter">After</span>
+                <div class="ba-divider">
+                  <div class="ba-handle" aria-hidden="true">⇄</div>
+                </div>
+                <input
+                  type="range"
+                  class="ba-range"
+                  min="5"
+                  max="95"
+                  value="50"
+                  data-i18n-aria="gallery.sliderAria"
+                  aria-label="Drag to compare before and after transformation"
+                />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span data-i18n="gallery.p2Cat">Exterior • Alpharetta, GA</span>
+                </div>
+                <h3 class="project-card__title" data-i18n="gallery.p2Title">
+                  Two-Story Siding &amp; Porch Restoration
+                </h3>
+                <p class="project-card__desc" data-i18n="gallery.p2Desc">
+                  Pressure washed, primed weathered trim, and finished in deep charcoal &amp; crisp
+                  white.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 3: Cabinets Before/After -->
+            <article class="project-card" data-category="cabinets">
+              <div class="ba-compare" data-ba-compare>
+                <div class="ba-layer ba-layer--after" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#eceae4" />
+                    <rect x="55" y="35" width="160" height="125" fill="#f9f8f5" stroke="#d9d4c9" stroke-width="3" />
+                    <rect x="235" y="35" width="170" height="125" fill="#f9f8f5" stroke="#d9d4c9" stroke-width="3" />
+                    <rect x="425" y="35" width="160" height="125" fill="#f9f8f5" stroke="#d9d4c9" stroke-width="3" />
+                    <rect x="55" y="215" width="530" height="16" fill="#ffffff" />
+                    <rect x="55" y="231" width="530" height="145" fill="#1e293b" />
+                    <line x1="205" y1="115" x2="205" y2="140" stroke="#d4af37" stroke-width="4" />
+                    <line x1="248" y1="115" x2="248" y2="140" stroke="#d4af37" stroke-width="4" />
+                    <line x1="205" y1="255" x2="205" y2="290" stroke="#d4af37" stroke-width="4" />
+                    <line x1="435" y1="255" x2="435" y2="290" stroke="#d4af37" stroke-width="4" />
+                  </svg>
+                </div>
+                <div class="ba-layer ba-layer--before" aria-hidden="true">
+                  <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="640" height="400" fill="#dcd3c2" />
+                    <rect x="55" y="35" width="160" height="125" fill="#b7793c" stroke="#855120" stroke-width="3" />
+                    <rect x="235" y="35" width="170" height="125" fill="#b7793c" stroke="#855120" stroke-width="3" />
+                    <rect x="425" y="35" width="160" height="125" fill="#b7793c" stroke="#855120" stroke-width="3" />
+                    <rect x="55" y="215" width="530" height="16" fill="#b4aa9a" />
+                    <rect x="55" y="231" width="530" height="145" fill="#9c632d" />
+                    <circle cx="205" cy="135" r="5" fill="#52371e" />
+                    <circle cx="248" cy="135" r="5" fill="#52371e" />
+                  </svg>
+                </div>
+                <span class="ba-tag ba-tag--before" data-i18n="gallery.tagBefore">Before</span>
+                <span class="ba-tag ba-tag--after" data-i18n="gallery.tagAfter">After</span>
+                <div class="ba-divider">
+                  <div class="ba-handle" aria-hidden="true">⇄</div>
+                </div>
+                <input
+                  type="range"
+                  class="ba-range"
+                  min="5"
+                  max="95"
+                  value="50"
+                  data-i18n-aria="gallery.sliderAria"
+                  aria-label="Drag to compare before and after transformation"
+                />
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span data-i18n="gallery.p3Cat">Cabinets • Roswell, GA</span>
+                </div>
+                <h3 class="project-card__title" data-i18n="gallery.p3Title">
+                  Kitchen Oak-to-Satin Pearl Transformation
+                </h3>
+                <p class="project-card__desc" data-i18n="gallery.p3Desc">
+                  Degreased, fine-sanded, sprayed with catalyzed enamel and modern brass pulls.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 4: Video Walkthrough -->
+            <article class="project-card" data-category="video">
+              <div class="video-thumb">
+                <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="400" fill="#151922" />
+                  <rect x="60" y="65" width="520" height="270" rx="8" fill="#1f2633" stroke="#d4af37" stroke-opacity="0.4" stroke-width="2" />
+                  <rect x="95" y="105" width="210" height="190" fill="#2c3547" />
+                  <rect x="335" y="105" width="210" height="190" fill="#eceae3" />
+                  <line x1="320" y1="90" x2="320" y2="310" stroke="#d4af37" stroke-width="3" />
+                </svg>
+                <button
+                  type="button"
+                  class="video-play-btn"
+                  data-video-trigger
+                  data-video-title-key="gallery.p4Title"
+                  data-i18n-aria="gallery.playAria"
+                  aria-label="Play video preview"
+                >
+                  ▶
+                </button>
+                <span class="video-duration">0:48 HD</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span data-i18n="gallery.p4Cat">Video Reel • Duluth, GA</span>
+                </div>
+                <h3 class="project-card__title" data-i18n="gallery.p4Title">
+                  Commercial Suite 48-Hour Turnaround
+                </h3>
+                <p class="project-card__desc" data-i18n="gallery.p4Desc">
+                  Click play to preview how project walkthrough videos appear on the live site.
+                </p>
+              </div>
+            </article>
+
+            <!-- Project 5: Video Time-Lapse -->
+            <article class="project-card" data-category="video exterior">
+              <div class="video-thumb">
+                <svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="640" height="400" fill="#12161d" />
+                  <polygon points="140,185 320,80 500,185" fill="#232934" />
+                  <rect x="170" y="185" width="300" height="145" fill="#323b4a" />
+                  <rect x="295" y="235" width="50" height="95" fill="#d4af37" />
+                </svg>
+                <button
+                  type="button"
+                  class="video-play-btn"
+                  data-video-trigger
+                  data-video-title-key="gallery.p5Title"
+                  data-i18n-aria="gallery.playAria"
+                  aria-label="Play video preview"
+                >
+                  ▶
+                </button>
+                <span class="video-duration">0:35 HD</span>
+              </div>
+              <div class="project-card__body">
+                <div class="project-card__meta">
+                  <span data-i18n="gallery.p5Cat">Video Reel • Atlanta, GA</span>
+                </div>
+                <h3 class="project-card__title" data-i18n="gallery.p5Title">
+                  Exterior Brick &amp; Accent Door Time-Lapse
+                </h3>
+                <p class="project-card__desc" data-i18n="gallery.p5Desc">
+                  Before-and-after video showcase uploaded directly through the Admin panel.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Reviews Section -->
+      <section class="section" id="reviews">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow" data-i18n="reviews.eyebrow">Client Feedback</div>
+            <h2 class="section-title" data-i18n="reviews.title">What Our Clients Say About Us</h2>
+            <p class="section-subtitle" data-i18n="reviews.subtitle">
+              Homeowners and business owners leave direct ratings and comments about our crew,
+              cleanliness, and finish quality.
+            </p>
+          </div>
+
+          <div class="reviews-layout">
+            <div>
+              <div class="rating-summary">
+                <div>
+                  <div class="rating-summary__score">4.9 / 5.0</div>
+                  <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                </div>
+                <div data-i18n="reviews.avgLabel">Based on 48 verified sample reviews</div>
+              </div>
+
+              <div class="reviews-list">
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div>
+                      <h3 class="review-card__author">Michael &amp; Laura Dawson</h3>
+                      <div class="review-card__location">Marietta, GA</div>
+                    </div>
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                  </div>
+                  <p class="review-card__quote" data-i18n="reviews.r1Quote">
+                    "The Hesed crew repaired three drywall seams and repainted our entire main
+                    floor in three days. Not a single speck of paint on our hardwood floors."
+                  </p>
+                  <span class="review-card__tag" data-i18n="reviews.r1Tag">
+                    Interior Painting • Marietta, GA
+                  </span>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div>
+                      <h3 class="review-card__author">Patricia Hernandez</h3>
+                      <div class="review-card__location">Roswell, GA</div>
+                    </div>
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                  </div>
+                  <p class="review-card__quote" data-i18n="reviews.r2Quote">
+                    "Our kitchen cabinets look brand new from the factory. Communication was clear
+                    from estimate to final walkthrough."
+                  </p>
+                  <span class="review-card__tag" data-i18n="reviews.r2Tag">
+                    Cabinet Refinishing • Roswell, GA
+                  </span>
+                </article>
+
+                <article class="review-card">
+                  <div class="review-card__top">
+                    <div>
+                      <h3 class="review-card__author">David Thompson</h3>
+                      <div class="review-card__location">Kennesaw, GA</div>
+                    </div>
+                    <div class="stars" aria-label="5 stars">★★★★★</div>
+                  </div>
+                  <p class="review-card__quote" data-i18n="reviews.r3Quote">
+                    "Very respectful team, fair pricing, and the exterior trim lines look razor
+                    sharp. Already recommended them to our neighbors."
+                  </p>
+                  <span class="review-card__tag" data-i18n="reviews.r3Tag">
+                    Exterior Painting • Kennesaw, GA
+                  </span>
+                </article>
+              </div>
+            </div>
+
+            <!-- Client Review Form -->
+            <aside class="panel-card">
+              <h3 class="section-title" data-i18n="reviews.formTitle">Leave Your Review</h3>
+              <p class="section-subtitle" data-i18n="reviews.formSub">
+                Share your experience with HESED Painting of Georgia LLC.
+              </p>
+
+              <form id="review-form" class="form-grid" novalidate>
+                <div class="field">
+                  <label data-i18n="reviews.lblRating">Your Rating</label>
+                  <div class="star-picker" id="star-picker" role="group" aria-label="Select rating">
+                    <button type="button" class="star-btn is-active" data-star="1" aria-label="1 star">★</button>
+                    <button type="button" class="star-btn is-active" data-star="2" aria-label="2 stars">★</button>
+                    <button type="button" class="star-btn is-active" data-star="3" aria-label="3 stars">★</button>
+                    <button type="button" class="star-btn is-active" data-star="4" aria-label="4 stars">★</button>
+                    <button type="button" class="star-btn is-active" data-star="5" aria-label="5 stars">★</button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="review-name" data-i18n="reviews.lblName">Full Name</label>
+                  <input
+                    id="review-name"
+                    type="text"
+                    class="input"
+                    maxlength="80"
+                    data-i18n-placeholder="reviews.phName"
+                    placeholder="e.g. Sarah Jenkins"
+                    required
+                  />
+                </div>
+
+                <div class="field">
+                  <label for="review-service" data-i18n="reviews.lblService">
+                    Service Performed
+                  </label>
+                  <select id="review-service" class="select">
+                    <option value="interior" data-i18n="services.s1Title">Interior Painting</option>
+                    <option value="exterior" data-i18n="services.s2Title">Exterior Painting</option>
+                    <option value="commercial" data-i18n="services.s3Title">Commercial Painting</option>
+                    <option value="cabinets" data-i18n="services.s4Title">Cabinet Refinishing</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="review-comment" data-i18n="reviews.lblComment">Your Comment</label>
+                  <textarea
+                    id="review-comment"
+                    rows="4"
+                    class="textarea"
+                    maxlength="500"
+                    data-i18n-placeholder="reviews.phComment"
+                    placeholder="Tell us how the crew did..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn--gold" data-i18n="reviews.btnSubmit">
+                  Submit Review (Preview)
+                </button>
+                <div
+                  id="review-feedback"
+                  class="form-feedback"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </form>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Free Estimate & Contact Section -->
+      <section class="section section--dark" id="estimate">
+        <div class="container contact-grid">
+          <div>
+            <div class="eyebrow" data-i18n="contact.eyebrow">Free Estimate</div>
+            <h2 class="section-title" data-i18n="contact.title">
+              Ready to Refresh Your Home or Business?
+            </h2>
+            <p class="section-subtitle" data-i18n="contact.subtitle">
+              Request a no-obligation on-site estimate anywhere in Metro Atlanta and surrounding
+              Georgia communities.
+            </p>
+
+            <div class="contact-info-list">
+              <div class="contact-item">
+                <div class="contact-item__label" data-i18n="contact.phoneLbl">
+                  Phone / Text (Placeholder)
+                </div>
+                <div class="contact-item__value">(404) 555-0194</div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item__label" data-i18n="contact.emailLbl">
+                  Email (Placeholder)
+                </div>
+                <div class="contact-item__value">estimates@hesedpainting-example.com</div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item__label" data-i18n="contact.areaLbl">Service Areas</div>
+                <div class="contact-item__value" data-i18n="contact.areaVal">
+                  Atlanta, Marietta, Alpharetta, Roswell, Duluth &amp; Surrounding GA
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item__label" data-i18n="contact.hoursLbl">Hours</div>
+                <div class="contact-item__value" data-i18n="contact.hoursVal">
+                  Mon – Sat: 8:00 AM – 6:00 PM
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel-card panel-card--dark">
+            <h3 class="section-title" data-i18n="contact.formTitle">Schedule Your Free Estimate</h3>
+            <form id="estimate-form" class="form-grid" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="est-name" data-i18n="contact.lblClientName">Your Name</label>
+                  <input id="est-name" type="text" class="input" maxlength="80" required />
+                </div>
+                <div class="field">
+                  <label for="est-phone" data-i18n="contact.lblPhone">Phone Number</label>
+                  <input id="est-phone" type="tel" class="input" maxlength="30" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="est-email" data-i18n="contact.lblEmail">Email Address</label>
+                  <input id="est-email" type="email" class="input" maxlength="100" />
+                </div>
+                <div class="field">
+                  <label for="est-type" data-i18n="contact.lblProjectType">Project Type</label>
+                  <select id="est-type" class="select">
+                    <option value="interior" data-i18n="services.s1Title">Interior Painting</option>
+                    <option value="exterior" data-i18n="services.s2Title">Exterior Painting</option>
+                    <option value="commercial" data-i18n="services.s3Title">Commercial Painting</option>
+                    <option value="cabinets" data-i18n="services.s4Title">Cabinet Refinishing</option>
+                    <option value="drywall" data-i18n="services.s5Title">Drywall &amp; Trim Repair</option>
+                    <option value="pressure" data-i18n="services.s6Title">Pressure Washing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="est-notes" data-i18n="contact.lblNotes">Project Details</label>
+                <textarea
+                  id="est-notes"
+                  rows="3"
+                  class="textarea"
+                  maxlength="600"
+                  data-i18n-placeholder="contact.phNotes"
+                  placeholder="Rooms, exterior stories, preferred timeline..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--gold" data-i18n="contact.btnEstimate">
+                Request Free Estimate
+              </button>
+              <div
+                id="estimate-feedback"
+                class="form-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <span data-i18n="footer.rights">
+          © 2026 HESED Painting of Georgia LLC. Prototype Preview.
+        </span>
+        <div class="footer__links">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#services" data-i18n="nav.services">Services</a>
+          <a href="#gallery" data-i18n="nav.gallery">Before &amp; After</a>
+          <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+          <a href="admin.html" data-i18n="footer.adminLink">Admin Panel Prototype</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Video Preview Modal -->
+    <div
+      class="modal-backdrop"
+      id="video-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="video-modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal">
+        <div class="modal__head">
+          <h3 class="modal__title" id="video-modal-title" data-i18n="modal.videoTitle">
+            Project Video Preview (Prototype Simulation)
+          </h3>
+          <button
+            type="button"
+            class="modal__close"
+            id="video-modal-close"
+            aria-label="Close modal"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="modal__body">
+          <canvas id="reel-canvas" class="reel-canvas" width="640" height="360"></canvas>
+          <p class="section-subtitle" data-i18n="modal.videoCaption">
+            Simulated time-lapse preview. In production, real MP4/WebM project videos uploaded in
+            Admin play here.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

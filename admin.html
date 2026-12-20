@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' blob: data:; media-src 'self' blob:; object-src 'none'; base-uri 'self'"
+    />
+    <title>Admin Prototype — HESED Painting of Georgia LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="spectrum-bar" aria-hidden="true"></div>
+
+    <div class="admin-shell">
+      <!-- Sidebar -->
+      <aside class="admin-sidebar">
+        <a href="index.html" class="brand">
+          <img
+            src="hesed.webp"
+            alt="HESED Painting of Georgia LLC Logo"
+            class="brand__logo"
+            width="52"
+            height="52"
+          />
+          <span class="brand__text">
+            <span class="brand__name">HESED</span>
+            <span class="brand__sub">Admin Studio</span>
+          </span>
+        </a>
+
+        <nav class="admin-nav" role="tablist" aria-label="Admin sections">
+          <button
+            type="button"
+            class="admin-nav__btn"
+            role="tab"
+            data-admin-tab="upload"
+            aria-selected="true"
+          >
+            <span>＋</span>
+            <span data-i18n="admin.navUpload">Add Before &amp; After</span>
+          </button>
+          <button
+            type="button"
+            class="admin-nav__btn"
+            role="tab"
+            data-admin-tab="library"
+            aria-selected="false"
+          >
+            <span>🖼️</span>
+            <span data-i18n="admin.navLibrary">Gallery Library</span>
+          </button>
+          <button
+            type="button"
+            class="admin-nav__btn"
+            role="tab"
+            data-admin-tab="reviews"
+            aria-selected="false"
+          >
+            <span>★</span>
+            <span data-i18n="admin.navReviews">Moderate Reviews</span>
+          </button>
+        </nav>
+
+        <div class="admin-sidebar__footer">
+          <div class="lang-switch" role="group" aria-label="Language selector">
+            <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="true">
+              EN
+            </button>
+            <button type="button" class="lang-switch__btn" data-lang-btn="pt" aria-pressed="false">
+              PT
+            </button>
+          </div>
+          <a href="index.html" class="btn btn--outline-gold btn--sm" data-i18n="admin.backSite">
+            ← Back to Public Site
+          </a>
+        </div>
+      </aside>
+
+      <!-- Main Admin Content -->
+      <main class="admin-main">
+        <div class="admin-topbar">
+          <div>
+            <h1 data-i18n="admin.title">Admin Media &amp; Reviews Studio</h1>
+            <p class="section-subtitle" data-i18n="admin.subtitle">
+              Manage Before &amp; After photos, project videos, and customer comments.
+            </p>
+          </div>
+        </div>
+
+        <div class="admin-notice" data-i18n="admin.notice">
+          Static Visual Prototype: You can test selecting local photos and videos to preview how the
+          upload works. Items are previewed in-memory only and are not saved to a server yet.
+        </div>
+
+        <!-- Overview Stats -->
+        <section class="stats-grid" aria-label="Overview metrics">
+          <div class="stat-card">
+            <div class="stat-card__label" data-i18n="admin.stat1Lbl">Published Projects</div>
+            <div class="stat-card__value">14</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label" data-i18n="admin.stat2Lbl">Video Walkthroughs</div>
+            <div class="stat-card__value">5</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label" data-i18n="admin.stat3Lbl">Client Reviews</div>
+            <div class="stat-card__value">48</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__label" data-i18n="admin.stat4Lbl">Pending Moderation</div>
+            <div class="stat-card__value">2</div>
+          </div>
+        </section>
+
+        <!-- Tab 1: Upload Before & After Photos or Video -->
+        <section class="admin-panel is-active" data-admin-panel="upload">
+          <div class="panel-card">
+            <h2 class="section-title" data-i18n="admin.uploadTitle">
+              Publish New Before &amp; After Showcase
+            </h2>
+            <p class="section-subtitle" data-i18n="admin.uploadSub">
+              Choose whether this showcase is a Before/After photo pair or a project video.
+            </p>
+
+            <form id="admin-upload-form" class="form-grid" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="proj-title" data-i18n="admin.lblProjTitle">Project Title</label>
+                  <input
+                    id="proj-title"
+                    type="text"
+                    class="input"
+                    maxlength="100"
+                    data-i18n-placeholder="admin.phProjTitle"
+                    placeholder="e.g. Buckhead Living Room Repaint"
+                    required
+                  />
+                </div>
+                <div class="field">
+                  <label for="proj-category" data-i18n="admin.lblCategory">Category</label>
+                  <select id="proj-category" class="select">
+                    <option value="interior" data-i18n="services.s1Title">Interior Painting</option>
+                    <option value="exterior" data-i18n="services.s2Title">Exterior Painting</option>
+                    <option value="commercial" data-i18n="services.s3Title">
+                      Commercial Painting
+                    </option>
+                    <option value="cabinets" data-i18n="services.s4Title">
+                      Cabinet Refinishing
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="proj-city" data-i18n="admin.lblCity">City (GA)</label>
+                  <input
+                    id="proj-city"
+                    type="text"
+                    class="input"
+                    maxlength="60"
+                    data-i18n-placeholder="admin.phCity"
+                    placeholder="e.g. Marietta, GA"
+                  />
+                </div>
+                <div class="field">
+                  <label for="media-type" data-i18n="admin.lblMediaType">Media Type</label>
+                  <select id="media-type" class="select">
+                    <option value="photos" data-i18n="admin.typePhotos">
+                      Before &amp; After Photo Pair
+                    </option>
+                    <option value="video" data-i18n="admin.typeVideo">
+                      Project Video (MP4 / WebM)
+                    </option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Photo Pair Zones -->
+              <div class="upload-zones" id="photo-upload-zones">
+                <div class="dropzone" data-dropzone="before">
+                  <strong data-i18n="admin.dropBefore">Drop or select BEFORE photo</strong>
+                  <p class="section-subtitle" data-i18n="admin.dropHintImg">
+                    JPG, PNG, or WEBP (visual preview only)
+                  </p>
+                  <input
+                    type="file"
+                    id="input-before"
+                    class="sr-only"
+                    accept="image/jpeg,image/png,image/webp"
+                  />
+                  <button
+                    type="button"
+                    class="btn btn--outline-dark btn--sm"
+                    data-pick-file="input-before"
+                    data-i18n="admin.btnChoose"
+                  >
+                    Select File
+                  </button>
+                  <div class="dropzone__preview" id="preview-before">
+                    <img alt="Before preview" id="img-before" />
+                  </div>
+                </div>
+
+                <div class="dropzone" data-dropzone="after">
+                  <strong data-i18n="admin.dropAfter">Drop or select AFTER photo</strong>
+                  <p class="section-subtitle" data-i18n="admin.dropHintImg">
+                    JPG, PNG, or WEBP (visual preview only)
+                  </p>
+                  <input
+                    type="file"
+                    id="input-after"
+                    class="sr-only"
+                    accept="image/jpeg,image/png,image/webp"
+                  />
+                  <button
+                    type="button"
+                    class="btn btn--outline-dark btn--sm"
+                    data-pick-file="input-after"
+                    data-i18n="admin.btnChoose"
+                  >
+                    Select File
+                  </button>
+                  <div class="dropzone__preview" id="preview-after">
+                    <img alt="After preview" id="img-after" />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Video Zone -->
+              <div class="upload-zones upload-zones--single is-hidden" id="video-upload-zone" hidden>
+                <div class="dropzone" data-dropzone="video">
+                  <strong data-i18n="admin.dropVideo">Drop or select PROJECT VIDEO</strong>
+                  <p class="section-subtitle" data-i18n="admin.dropHintVid">
+                    MP4 or WEBM (visual preview only)
+                  </p>
+                  <input
+                    type="file"
+                    id="input-video"
+                    class="sr-only"
+                    accept="video/mp4,video/webm"
+                  />
+                  <button
+                    type="button"
+                    class="btn btn--outline-dark btn--sm"
+                    data-pick-file="input-video"
+                    data-i18n="admin.btnChoose"
+                  >
+                    Select File
+                  </button>
+                  <div class="dropzone__preview" id="preview-video">
+                    <video id="vid-preview" controls muted playsinline></video>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero__ctas">
+                <button type="submit" class="btn btn--gold" data-i18n="admin.btnSavePreview">
+                  Simulate Publish to Gallery
+                </button>
+                <button
+                  type="button"
+                  id="btn-clear-upload"
+                  class="btn btn--outline-dark"
+                  data-i18n="admin.btnClear"
+                >
+                  Clear Preview
+                </button>
+              </div>
+
+              <div
+                id="admin-upload-feedback"
+                class="form-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+        </section>
+
+        <!-- Tab 2: Gallery Library -->
+        <section class="admin-panel" data-admin-panel="library">
+          <div class="panel-card">
+            <h2 class="section-title" data-i18n="admin.libTitle">
+              Existing Gallery Items (Mock Data)
+            </h2>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="admin.thProject">Project</th>
+                    <th data-i18n="admin.thCategory">Category</th>
+                    <th data-i18n="admin.thType">Format</th>
+                    <th data-i18n="admin.thStatus">Status</th>
+                    <th data-i18n="admin.thActions">Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Living Room Full Repaint &amp; Trim Refresh</td>
+                    <td>Interior • Marietta, GA</td>
+                    <td>Before / After Photos</td>
+                    <td>
+                      <span class="status-pill status-pill--published" data-i18n="admin.statusPub">
+                        Published
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        class="btn btn--outline-dark btn--sm"
+                        data-demo-row-toggle
+                      >
+                        Toggle
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Two-Story Siding &amp; Porch Restoration</td>
+                    <td>Exterior • Alpharetta, GA</td>
+                    <td>Before / After Photos</td>
+                    <td>
+                      <span class="status-pill status-pill--published" data-i18n="admin.statusPub">
+                        Published
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        class="btn btn--outline-dark btn--sm"
+                        data-demo-row-toggle
+                      >
+                        Toggle
+                      </button>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>Commercial Suite 48-Hour Turnaround</td>
+                    <td>Video • Duluth, GA</td>
+                    <td>MP4 Video</td>
+                    <td>
+                      <span class="status-pill status-pill--published" data-i18n="admin.statusPub">
+                        Published
+                      </span>
+                    </td>
+                    <td>
+                      <button
+                        type="button"
+                        class="btn btn--outline-dark btn--sm"
+                        data-demo-row-toggle
+                      >
+                        Toggle
+                      </button>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- Tab 3: Moderate Reviews -->
+        <section class="admin-panel" data-admin-panel="reviews">
+          <div class="panel-card">
+            <h2 class="section-title" data-i18n="admin.revTitle">
+              Customer Reviews Moderation
+            </h2>
+            <p class="section-subtitle" data-i18n="admin.revSub">
+              Approve or hide customer reviews before they display publicly.
+            </p>
+
+            <div class="reviews-list">
+              <article class="review-card" data-mod-card>
+                <div class="review-card__top">
+                  <div>
+                    <h3 class="review-card__author">Sarah Jenkins • ★★★★★</h3>
+                    <div class="review-card__location">Interior Painting • Smyrna, GA</div>
+                  </div>
+                  <span class="status-pill status-pill--pending" data-mod-status data-i18n="admin.statusPend">
+                    Pending
+                  </span>
+                </div>
+                <p class="review-card__quote">
+                  "Cleanest painting crew we have ever hired. Our foyer and hallway look spotless."
+                </p>
+                <div class="hero__ctas">
+                  <button
+                    type="button"
+                    class="btn btn--gold btn--sm"
+                    data-mod-action="published"
+                    data-i18n="admin.btnApprove"
+                  >
+                    Approve
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn--outline-dark btn--sm"
+                    data-mod-action="hidden"
+                    data-i18n="admin.btnHide"
+                  >
+                    Hide
+                  </button>
+                </div>
+              </article>
+
+              <article class="review-card" data-mod-card>
+                <div class="review-card__top">
+                  <div>
+                    <h3 class="review-card__author">Michael &amp; Laura Dawson • ★★★★★</h3>
+                    <div class="review-card__location">Interior Painting • Marietta, GA</div>
+                  </div>
+                  <span class="status-pill status-pill--published" data-mod-status data-i18n="admin.statusPub">
+                    Published
+                  </span>
+                </div>
+                <p class="review-card__quote">
+                  "The Hesed crew repaired three drywall seams and repainted our entire main floor in
+                  three days."
+                </p>
+                <div class="hero__ctas">
+                  <button
+                    type="button"
+                    class="btn btn--gold btn--sm"
+                    data-mod-action="published"
+                    data-i18n="admin.btnApprove"
+                  >
+                    Approve
+                  </button>
+                  <button
+                    type="button"
+                    class="btn btn--outline-dark btn--sm"
+                    data-mod-action="hidden"
+                    data-i18n="admin.btnHide"
+                  >
+                    Hide
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/admin.js"></script>
+  </body>
+</html>
